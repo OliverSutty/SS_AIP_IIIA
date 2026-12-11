@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 64" width="290" height="64" fill="none" role="img" aria-label="EL/ORAVA – Elektro na rovinu">
+  <title>EL/ORAVA – Elektro na rovinu</title>
+  <!-- Symbol: Fázová priamka s elektrickým impulzom -->
+  <rect x="4" y="4" width="56" height="56" rx="4" stroke="#111827" stroke-width="4" />
+  <rect x="12" y="13" width="12" height="3.5" fill="#111827" />
+  <path d="M12 32H24L29 20L35 44L40 32H52" stroke="#0369A1" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" />
+  <rect x="40" y="47.5" width="12" height="3.5" fill="#111827" />
+
+  <!-- Logotyp -->
+  <text x="76" y="34" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#111827">EL<tspan fill="#0369A1">/</tspan>ORAVA</text>
+  <text x="76" y="52" font-family="'Space Mono', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#4B5563">ELEKTRO NA ROVINU</text>
+</svg>
